@@ -65,7 +65,7 @@ Once the containers are running, you will find a `target/` folder in the lab dir
 
 ### 🔗 Ready to start your Blue Team training?
 
-[![Get Labs](https://img.shields.io/badge/🛡️_GET_LABS-0F2027?style=for-the-badge&logoColor=white)](https://share.google/j1dgDuXhzcqnLRIzt)
+[![Get Labs](https://img.shields.io/badge/🛡️_GET_LABS-0F2027?style=for-the-badge&logoColor=white)](https://share.google/RVBYHsMm1p9AQbrK9)
 
 </div>
 
@@ -87,7 +87,7 @@ Each lab in this repository follows a consistent, pedagogical structure designed
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-00B4DB?style=for-the-badge&logoColor=white)](https://share.google/j1dgDuXhzcqnLRIzt)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-00B4DB?style=for-the-badge&logoColor=white)](https://share.google/RVBYHsMm1p9AQbrK9)
 
 </div>
 
@@ -140,7 +140,7 @@ Please read our `CONTRIBUTING.md` for detailed guidelines on creating new labs a
 
 ### 🚀 Start defending today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-4CAF50?style=for-the-badge&logoColor=white)](https://share.google/j1dgDuXhzcqnLRIzt)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-4CAF50?style=for-the-badge&logoColor=white)](https://share.google/RVBYHsMm1p9AQbrK9)
 
 <sub>Crafted with precision and ❤️ by the Blue Team Cybersecurity Labs community</sub>
 
